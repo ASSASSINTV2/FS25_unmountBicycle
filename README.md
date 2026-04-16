@@ -39,12 +39,12 @@ Sobald der Spieler im Fahrzeug sitzt und ein Fahrrad montiert ist:
    </extraSourceFiles>
    
    <specializations>
-     <specialization name="unmountBicycle" />
+       <specialization name="unmountBicycle" />
    </specializations>
    
    <actions>
 	   <action name="UNMOUNT_BICYCLE" category="GENERAL" input="KEY_U"/>
-	 </actions>
+   </actions>
    
 	 <inputBindings>
 	   <action name="UNMOUNT_BICYCLE">
